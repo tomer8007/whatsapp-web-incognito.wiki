@@ -1,4 +1,3 @@
-# Chrome Extension Privacy Policy
 This page is included as required by the Chrome Web Store, and details exactly what personal information is collected (if any) by the extension and the usage of each.
 ## WAIncognito 
 #### Information collected
